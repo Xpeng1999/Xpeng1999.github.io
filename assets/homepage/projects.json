@@ -1,20 +1,59 @@
 [
   {
-    "id": "mundisense",
-    "tag": "multimodal,reliable",
-    "year": "2026 · Research release",
-    "title": "MundiSense v1: Audio-visual emotion perception",
+    "id": "mundiloop",
+    "tag": "embodied,multimodal,reliable",
+    "year": "2026.12 · Live hardware demo",
+    "title": "MundiLoop「知微」: Dual-Speed Embodied Affective Robot-Use Agent",
     "authors": "<strong>Boyuan Peng</strong> · <a class=\"project-brand\" href=\"https://xpeng1999.github.io/MundiSense_v1/\"><img src=\"assets/homepage/mundiscope-logo.png\" width=\"24\" height=\"24\" alt=\"\">Mundiscope · 洞悉尘世</a>",
-    "desc": "Bringing voice and facial expression together, with room for uncertainty. MundiSense v1 is Mundiscope’s Sense layer for Chinese-language, single-person interaction: a LoRA-adapted Qwen2.5-Omni-7B combines with HuBERT and CLIP specialists to estimate observable expression, route missing inputs and abstain when evidence is uncertain. Sense → Remember → Express is the broader direction; memory and expressive response remain future work.",
-    "note": "EmotionTalk R3: macro-F1 0.645 on 1,929 utterances, without threshold rejection. CH-SIMS v2: sentiment Pearson r = 0.792 on 976 media-available clips of 1,034. These measure different tasks; expression estimates do not establish a person’s inner state.",
+    "desc": "Closing the Sense → Decide → Express → Guard loop on a real WidowX-250S robot arm. MundiLoop pairs four-modality affective perception (frozen MundiSense H3 audio-visual fusion, SenseVoice ASR/SER tags and physical loudness) with 30 Hz wrist gaze locking and a dual-speed Robot-Use Agent (RUA) brain: a sub-0.6 s local reflex fires immediately while GPT-6.3-Astra choreographs context-aware second-act beats in a 6-D semantic posture-dial space (lean, height, pitch, tilt, gaze, tempo)—never raw joint angles. An external 100 Hz S0 safety cage enforces speed caps, workspace bounds and human-proximity stops outside the model.",
+    "note": "WidowX-250S + dual RGB-D (D455/D435) + 6-mic array · 7/7 emotions live on hardware · 0.68 s P95 perception round-trip · 100 Hz kinematics-rehearsed safety layer",
     "links": [
       [
         "Project",
         "https://xpeng1999.github.io/MundiSense_v1/"
       ],
       [
+        "Live Demo",
+        "https://xpeng1999.github.io/MundiSense_v1/#feel"
+      ],
+      [
+        "System",
+        "https://xpeng1999.github.io/MundiSense_v1/#how"
+      ],
+      [
+        "Code",
+        "https://github.com/Xpeng1999/MundiSense_v1"
+      ]
+    ],
+    "keywords": [
+      "Robot-Use Agents (RUA)",
+      "Agentic Robotics",
+      "Embodied Affective AI",
+      "Dual-Speed Control",
+      "Closed-Loop HRI"
+    ],
+    "tagline": "Machines that read the room — now they answer with a body.",
+    "figure": "mundiloop-architecture.png",
+    "figure_height": 130,
+    "figure_alt": "MundiLoop dual-speed embodied affective Robot-Use Agent (RUA) architecture and seven-emotion real-hardware reactions on WidowX-250S.",
+    "figure_caption": "Dual-speed RUA architecture · click to zoom"
+  },
+  {
+    "id": "mundisense",
+    "tag": "multimodal,reliable",
+    "year": "2026.10 · Research release",
+    "title": "MundiSense v1: Audio-visual emotion perception",
+    "authors": "<strong>Boyuan Peng</strong> · <a class=\"project-brand\" href=\"https://xpeng1999.github.io/MundiSense_v1/#sense\"><img src=\"assets/homepage/mundiscope-logo.png\" width=\"24\" height=\"24\" alt=\"\">Mundiscope · 洞悉尘世</a>",
+    "desc": "Bringing voice and facial expression together, with room for uncertainty. MundiSense v1 is Mundiscope’s Sense layer for Chinese-language, single-person interaction: a LoRA-adapted Qwen2.5-Omni-7B combines with HuBERT and CLIP specialists to estimate observable expression, route missing inputs and abstain when evidence is uncertain. Sense → Express → Remember is the broader direction; expressive embodiment is now live in MundiLoop, while cross-turn memory remains next.",
+    "note": "EmotionTalk R3: macro-F1 0.645 on 1,929 utterances, without threshold rejection. CH-SIMS v2: sentiment Pearson r = 0.792 on 976 media-available clips of 1,034. These measure different tasks; expression estimates do not establish a person’s inner state.",
+    "links": [
+      [
+        "Project",
+        "https://xpeng1999.github.io/MundiSense_v1/#sense"
+      ],
+      [
         "Demo",
-        "https://xpeng1999.github.io/MundiSense_v1/#demo"
+        "https://xpeng1999.github.io/MundiSense_v1/#sense"
       ],
       [
         "Report",
