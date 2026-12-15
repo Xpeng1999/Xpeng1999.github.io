@@ -2,10 +2,10 @@
 
 ## MundiSense demo excerpt
 
-Source: https://xpeng1999.github.io/MundiSense_v1/demo/MundiSense_v1_demo.mp4
-Repository: https://github.com/Xpeng1999/MundiSense_v1/blob/main/docs/demo/MundiSense_v1_demo.mp4
+Source: https://xpeng1999.github.io/mundiscope/demo/MundiSense_v1_demo.mp4
+Repository: https://github.com/Xpeng1999/mundiscope/blob/main/docs/demo/MundiSense_v1_demo.mp4
 Git blob: `c5c8dfdd65e5bc6878b12c04c65fb7150290f269`
-Chapter metadata: https://github.com/Xpeng1999/MundiSense_v1/blob/main/docs/demo/chapters.json
+Chapter metadata: https://github.com/Xpeng1999/mundiscope/blob/main/docs/demo/chapters.json
 
 `mundisense-demo.gif` samples 5.3–15.0 seconds (9.7 seconds), the first EmotionTalk example. Original playback timing is preserved; frames are sampled at 10 fps and resized to 480 × 270. There is no new drawing, model output, overlay or recoloring. GIF has no audio. `mundisense-demo-poster.jpg` is a source frame at 13.8 seconds. Clicking the thumbnail opens the full demo.
 
