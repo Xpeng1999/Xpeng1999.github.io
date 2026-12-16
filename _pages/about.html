@@ -41,7 +41,7 @@ redirect_from:
               My latest project, <a href="https://xpeng1999.github.io/mundiscope/">MundiLoop「知微」</a>,
               deploys the <a href="#mundisense">MundiSense v1</a> perception core onto a real robot arm as a
               dual-speed embodied affective Robot-Use Agent (RUA), closing the loop from audio-visual sensing to
-              safety-guarded body language.
+              safety-guarded body language and benchmarked across 15 external multimodal and reasoning models.
             </p>
 			<div style="width: 100%; height: 1px; background: linear-gradient(to right, transparent, #ccc 20%, #ccc 80%, transparent); margin: 10px 0;"></div>
 
@@ -103,11 +103,11 @@ redirect_from:
 	            <br>
 	            <td style="padding:0px;width:100%;vertical-align:middle">
               <P class="news-first-entry">
-                <li class="news-entry"><span class="news-date-badge">Dec. 2026</span> <a href="https://xpeng1999.github.io/mundiscope/">MundiLoop「知微」</a> deploys the MundiSense perception core onto a real WidowX-250S robot arm as a dual-speed embodied affective Robot-Use Agent (RUA). Watch the seven-emotion live hardware demos and read the <a href="https://xpeng1999.github.io/mundiscope/mundiloop-report/technical_report.html">technical report</a>.
+                <li class="news-entry"><span class="news-date-badge">Dec. 2026</span> <a href="https://xpeng1999.github.io/mundiscope/">MundiLoop「知微」</a> deploys the MundiSense perception core onto a real WidowX-250S robot arm as a dual-speed embodied affective Robot-Use Agent (RUA), achieving 73.9% 360-turn HRI arbitration (+16.7–32.0 pt over 11 external models) and 100% kinematic safety with 0.00° gaze drift across 6 reasoning backbones. Explore the <a href="https://xpeng1999.github.io/mundiscope/#feel">live hardware demos</a>, <a href="https://xpeng1999.github.io/mundiscope/#bench">benchmarks</a> and <a href="https://xpeng1999.github.io/mundiscope/mundiloop-report/technical_report.html">technical report</a>.
                 </li>
               </P>
               <P>
-                <li class="news-entry"><span class="news-date-badge">Oct. 2026</span> <a href="https://xpeng1999.github.io/mundiscope/#sense">MundiSense v1</a> introduces Mundiscope’s audio-visual perception layer. Explore the 1 min 44 s recorded demo, <a href="https://xpeng1999.github.io/mundiscope/report/technical_report.html">technical report</a> and research code.
+                <li class="news-entry"><span class="news-date-badge">Oct. 2026</span> <a href="https://xpeng1999.github.io/mundiscope/#sense">MundiSense v1</a> introduces Mundiscope’s selective audio-visual perception layer, outperforming 12 external Omni/SER/FER baselines on unseen-speaker Chinese dialogue (+20.1 pt Macro-F1 over HumanOmni-7B; ECE-15 3.12%). Explore the <a href="https://xpeng1999.github.io/mundiscope/#sense">recorded demo</a>, <a href="https://xpeng1999.github.io/mundiscope/#bench">external benchmarks</a> and <a href="https://xpeng1999.github.io/mundiscope/report/technical_report.html">technical report</a>.
                 </li>
               </P>
               <P>
@@ -331,14 +331,14 @@ redirect_from:
               <br>
               <strong>Boyuan Peng</strong> · <a class="project-brand" href="https://xpeng1999.github.io/mundiscope/"><img src="assets/homepage/mundiscope-logo.png" width="24" height="24" alt="">Mundiscope · 洞悉尘世</a>
               <br>
-              <a href="https://xpeng1999.github.io/mundiscope/">Project</a> / <a href="https://xpeng1999.github.io/mundiscope/#feel">Live Demo</a> / <a href="https://xpeng1999.github.io/mundiscope/mundiloop-report/technical_report.html">Report</a> / <a href="https://xpeng1999.github.io/mundiscope/#how">System</a> / <a href="https://github.com/Xpeng1999/mundiscope">Code</a>
+              <a href="https://xpeng1999.github.io/mundiscope/">Project</a> / <a href="https://xpeng1999.github.io/mundiscope/#feel">Live Demo</a> / <a href="https://xpeng1999.github.io/mundiscope/#bench">Benchmarks</a> / <a href="https://xpeng1999.github.io/mundiscope/mundiloop-report/technical_report.html">Report</a> / <a href="https://xpeng1999.github.io/mundiscope/#how">System</a> / <a href="https://github.com/Xpeng1999/mundiscope">Code</a>
               <br>
               <em><strong>2026.12 · Live hardware demo</strong></em>
               <p></p>
               <p class="project-tagline">Machines that read the room — now they answer with a body.</p>
-              <p>Closing the Sense → Decide → Express → Guard loop on a real WidowX-250S robot arm. MundiLoop pairs four-modality affective perception (frozen MundiSense H3 audio-visual fusion, SenseVoice ASR/SER tags and physical loudness) with 30 Hz wrist gaze locking and a dual-speed Robot-Use Agent (RUA) brain: a sub-0.6 s local reflex fires immediately while GPT-6.3-Astra choreographs context-aware second-act beats in a 6-D semantic posture-dial space (lean, height, pitch, tilt, gaze, tempo)—never raw joint angles. An external 100 Hz S0 safety cage enforces speed caps, workspace bounds and human-proximity stops outside the model.</p>
+              <p>Closing the Sense → Decide → Express → Guard loop on a real WidowX-250S robot arm. MundiLoop pairs four-modality affective perception (frozen MundiSense H3 audio-visual fusion, SenseVoice ASR/SER tags and pre-normalization physical loudness) with 30 Hz wrist gaze locking and a dual-speed Robot-Use Agent (RUA) brain: a local reflex fires immediately while GPT-6.3-Astra choreographs context-aware second-act beats in a 6-D semantic posture-dial space (lean, height, pitch, tilt, gaze, tempo)—never raw joint angles. An external 100 Hz S0 safety layer enforces PoE kinematic bounds, speed caps and voice-onset preemption outside the model, outperforming 11 external Omni/SER/FER models on 360 physical-regime HRI turns and achieving 100% safety with 0.00° gaze drift across 6 foundation backbones.</p>
               <ul class="project-keywords" aria-label="Project keywords"><li>Robot-Use Agents (RUA)</li><li>Agentic Robotics</li><li>Embodied Affective AI</li><li>Dual-Speed Control</li><li>Closed-Loop HRI</li></ul>
-              <p class="project-context">WidowX-250S + dual RGB-D (D455/D435) + 6-mic array · 7/7 emotions live on hardware · 0.68 s P95 perception round-trip · 100 Hz kinematics-rehearsed safety layer</p>
+              <p class="project-context">360-turn HRI arbitration: 73.9% action accuracy (+16.7–32.0 pt over 11 external models), 0.0% servo-noise false triggers, 100% interruption &amp; KnowNo recall · 1,260 kinematic episodes across 6 backbones (DeepSeek-V3/R1, Qwen3-14B/8B, Qwen2.5-Omni/VL-7B): 100% safety, 0.00° gaze error, up to 7.9× faster planning · Live 100 Hz preemption: 5.38 ms mean (3.50 mm slip) and 63× lower splice jerk than naive async</p>
             </td>
           </tr>
           <tr id="mundisense" data-tags="multimodal,reliable">
@@ -354,14 +354,14 @@ redirect_from:
               <br>
               <strong>Boyuan Peng</strong> · <a class="project-brand" href="https://xpeng1999.github.io/mundiscope/#sense"><img src="assets/homepage/mundiscope-logo.png" width="24" height="24" alt="">Mundiscope · 洞悉尘世</a>
               <br>
-              <a href="https://xpeng1999.github.io/mundiscope/#sense">Project</a> / <a href="https://xpeng1999.github.io/mundiscope/#sense">Demo</a> / <a href="https://xpeng1999.github.io/mundiscope/report/technical_report.html">Report</a> / <a href="https://github.com/Xpeng1999/mundiscope">Code</a>
+              <a href="https://xpeng1999.github.io/mundiscope/#sense">Project</a> / <a href="https://xpeng1999.github.io/mundiscope/#sense">Demo</a> / <a href="https://xpeng1999.github.io/mundiscope/#bench">Benchmarks</a> / <a href="https://xpeng1999.github.io/mundiscope/report/technical_report.html">Report</a> / <a href="https://github.com/Xpeng1999/mundiscope">Code</a>
               <br>
               <em><strong>2026.10 · Research release</strong></em>
               <p></p>
               <p class="project-tagline">A first sense for human interaction.</p>
-              <p>Bringing voice and facial expression together, with room for uncertainty. MundiSense v1 is Mundiscope’s Sense layer for Chinese-language, single-person interaction: a LoRA-adapted Qwen2.5-Omni-7B combines with HuBERT and CLIP specialists to estimate observable expression, route missing inputs and abstain when evidence is uncertain. Sense → Express → Remember is the broader direction; expressive embodiment is now live in MundiLoop, while cross-turn memory remains next.</p>
+              <p>Bringing voice and facial expression together, with room for uncertainty. MundiSense v1 is Mundiscope’s Sense layer for Chinese-language, single-person interaction: a LoRA-adapted Qwen2.5-Omni-7B combines with Chinese HuBERT and CLIP temporal specialists through calibrated log-linear fusion to estimate observable expression, route missing inputs and abstain under low confidence or competing faces—recovering a 3.1× naive-ensemble calibration collapse by 5.3× without retraining.</p>
               <ul class="project-keywords" aria-label="Project keywords"><li>Multimodal LLMs</li><li>Affective Computing</li><li>Audio-Visual Fusion</li><li>Uncertainty-Aware AI</li></ul>
-              <p class="project-context">EmotionTalk R3: macro-F1 0.645 on 1,929 utterances, without threshold rejection. CH-SIMS v2: sentiment Pearson r = 0.792 on 976 media-available clips of 1,034. These measure different tasks; expression estimates do not establish a person’s inner state.</p>
+              <p class="project-context">EmotionTalk R3 (1,929 unseen-speaker turns): macro-F1 0.646 (OP-A) / 0.645 (OP-N) and 0.694 accepted at R90 (88.5% cov), +20.1 pt (+24.9 pt R90) over strongest external Omni MLLM (HumanOmni-7B, 0.444); Hard-3 minority F1 0.517 vs 0.277; ECE-15 3.12%; AURC 0.109. CH-SIMS v2 lockbox (1,034 clips): zero-shot Pearson r = 0.792 (0.810 selective vs 0.673 best external), reducing 257-clip multi-face blind emission from 100% to 0%.</p>
             </td>
           </tr>
           <tr id="cell-segmentation" data-tags="reliable,scientific">
